@@ -1,9 +1,16 @@
-# KiCAD Plugins
+# KiCAD Plugin
+This plugin generates magnetic loop antennae in KiCAD. The plugin uses alllayers in the KiCAD project to create the coil. The user can select:
+- Direction
+- - Counter Clockwise
+  - Clockwise
+- Turns per Layer
+- Spiral Direction
+- - In
+  - Out
 
 ## Tools
-- Square Magnetic Loop antenna PCB generator
-- Track Length Measurement
-    - Taken from https://github.com/charkster/track_length_plugin_kicad/blob/main/track_length_plugin_kicad.py
+- Square Coil
+- Circular Coil
 
 # License
 # pcb-coil-wizard
