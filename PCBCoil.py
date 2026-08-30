@@ -493,4 +493,4 @@ if __name__ == '__main__':
         pts_per_turn = 72,
         spiral_ccw   = True,
     )
-    circ.plot(circ_layout, title="Circular Coil")s
+    circ.plot(circ_layout, title="Circular Coil")
