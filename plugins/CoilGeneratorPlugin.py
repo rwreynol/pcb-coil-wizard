@@ -375,7 +375,7 @@ class CoilGeneratorPlugin(pcbnew.ActionPlugin):
         self.category           = "Coil Tools"
         self.description        = "Generates multi-layer rectangular and circular coils"
         self.show_toolbar_button = True
-        self.icon_file_name = os.path.join(os.path.dirname(__file__), '..', 'resources', 'icon.png')
+        #self.icon_file_name = os.path.join(os.path.dirname(__file__), '..', 'resources', 'icon.png')
 
     def Run(self):
         app    = wx.GetApp() or wx.App(False)
