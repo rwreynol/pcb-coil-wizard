@@ -1,6 +1,6 @@
 {
-  "identifier": "com.github.rwreynol.pcb-coil-wizard",
-  "name": "PCB Coil Wizard",
+  "identifier": "com.github.rwreynol.pcb-coil-generator",
+  "name": "PCB Coil Generator",
   "description": "Generates multi-layer rectangular and circular PCB coils",
   "description_full": "KiCad action plugin for generating staggered multi-layer PCB coils. Supports rectangular (chamfered) and circular spiral types, with spiral-in/out, clockwise/counter-clockwise winding, and configurable turns, layers, trace width, and spacing. Each layer is staggered by half the pitch for tighter inter-layer coupling.",
   "type": "plugin",
@@ -12,7 +12,8 @@
   },
   "license": "MIT",
   "resources": {
-    "homepage": "https://github.com/rwreynol/pcb-coil-wizard"
+    "homepage": "https://github.com/rwreynol/pcb-coil-generator",
+    "icon": "resources/icon.png"
   },
   "tags": ["coil", "inductor", "spiral", "wireless-charging", "multi-layer"],
   "versions": [
@@ -21,9 +22,9 @@
       "status": "stable",
       "kicad_version": "7.0",
       "kicad_version_max": "8.99",
-      "download_url": "https://github.com/rwreynol/pcb-coil-wizard/releases/download/v1.0.0/pcb-coil-wizard.zip",
-      "download_sha256": "185d3573a810caeac8172dc584d3779e175878732bdd5bad4874894d7bda02ba",
-      "install_size": 9003
+      "download_url": "https://github.com/rwreynol/pcb-coil-generator/releases/download/v1.0.0/pcb-coil-generator.zip",
+      "download_sha256": "ce8c6abce0c229706c8df4ef4e6b0b4b065890204308400ab772e306e5f91a44",
+      "install_size": 10853
     }
   ]
 }
