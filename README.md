@@ -16,4 +16,4 @@ This plugin generates magnetic loop antennae in KiCAD. The plugin uses alllayers
 - Circular Coil
 
 # License
-
+MIT
