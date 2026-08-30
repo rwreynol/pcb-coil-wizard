@@ -10,10 +10,12 @@ Comments generated with the help of claude
 """
 
 import pcbnew
-import os
 import math
 import wx
 import PCBCoil
+
+import os, sys
+sys.path.insert(0, os.path.dirname(__file__))
 
 
 # ─────────────────────────────────────────────────────────────────────────────
